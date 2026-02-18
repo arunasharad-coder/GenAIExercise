@@ -1,0 +1,2 @@
+# GenAIExercise
+GenAI course Exercise
